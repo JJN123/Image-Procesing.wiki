@@ -1,3 +1,19 @@
 Welcome to the Image-Processing wiki!
 
+In this project I apply various filters to the following image 
+
+[[https://github.com/JJN123/Image-Procesing/blob/master/originalgreyscale.png]]
+
+For example, after applying a Gaussian filter:
+
+[[https://github.com/JJN123/Image-Procesing/blob/master/filteredblur.png]]
+
+Also of interest is the fft of a filter. For example, we can why the above image is blurred after a Gaussian filter is applied. The fft of a Gaussian filter is another Gaussian, and so by the convolution theorem, the Gaussian filter will remove high frequencies. This explains the above result; edges are blurred.
+
+Gaussian Filter:
+[[https://github.com/JJN123/Image-Procesing/blob/master/blurspatialnoax.png]]
+
+FFT of Gaussian Filter
+
 [[https://github.com/JJN123/Image-Procesing/blob/master/Blurfilterfftnoax.png]]
+
