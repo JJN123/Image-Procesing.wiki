@@ -1,6 +1,6 @@
 Welcome to the Image-Processing wiki!
 
-In this project I apply various filters to the following image 
+In this project I apply various filters to the following image:
 
 [[https://github.com/JJN123/Image-Procesing/blob/master/originalgreyscale.png]]
 
