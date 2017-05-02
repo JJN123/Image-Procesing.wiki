@@ -13,7 +13,10 @@ To understand the results of each filter, I examined the fft of each. For exampl
 Gaussian Filter:
 [[https://github.com/JJN123/Image-Procesing/blob/master/blurspatialnoax.png]]
 
-FFT of Gaussian Filter
+FFT of Gaussian Filter:
 
 [[https://github.com/JJN123/Image-Procesing/blob/master/Blurfilterfftnoax.png]]
 
+Applying the Sobel filter results in edge detection, for example the y-Sobel filter gives:
+
+[[https://github.com/JJN123/Image-Procesing/blob/master/filteredvert.png]]
