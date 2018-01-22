@@ -8,7 +8,9 @@ For example, after applying a Gaussian filter:
 
 [[https://github.com/JJN123/Image-Procesing/blob/master/filteredblur.png]]
 
-To understand the results of each filter, I examined their fft's. For example, we can see why the above image is blurred after a Gaussian filter is applied. The fft of a Gaussian filter is another Gaussian, and so by the convolution theorem, the Gaussian filter will remove high frequencies. That is, regions of high frequencies(radially outward) have low intensity the Gaussian fft. This explains the above result; edges (high frequency) are blurred.
+To understand the results of each filter, I examined their fft's. For example, we can see why the above image is blurred after a Gaussian filter is applied. The fft of a Gaussian filter is another Gaussian, which has darker regions moving radially outward (direction of increasing frequency).
+
+By the convolution theorem, the dark regions of the Gaussian filter fft will multiply the high frequency regions of the filtered signals frequency spectrum. This explains the above result; edges (high frequency) are blurred.
 
 Gaussian Filter:
 [[https://github.com/JJN123/Image-Procesing/blob/master/blurspatialnoax.png]]
